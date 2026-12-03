@@ -106,6 +106,12 @@ const builds: Build[] = [
 
 const experience: ExperienceEntry[] = [
   {
+    company: "Alignerr",
+    role: "AI Model Evaluation Contractor · Agentic Coding",
+    timeframe: "2026 – present",
+    note: "Evaluating frontier coding agents on long-horizon software engineering tasks across Python, TypeScript and React Native. 100+ structured evaluations across four engineering teams.",
+  },
+  {
     company: "DFW International Airport",
     role: "Senior React Native Developer · Contract",
     timeframe: "2025",
