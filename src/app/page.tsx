@@ -109,13 +109,13 @@ const experience: ExperienceEntry[] = [
     company: "DFW International Airport",
     role: "Senior React Native Developer · Contract",
     timeframe: "2025",
-    note: "Next-generation field ops app. ArcGIS migration, offline-first architecture, encrypted GPS breadcrumbs. 150+ iPads deployed.",
+    note: "Next-generation field ops app. ArcGIS migration, offline-first architecture, integrity-checked GPS breadcrumbs. 150+ iPads deployed.",
     href: "/work/dfw-airport",
   },
   {
     company: "Emcee",
     role: "Senior Full-Stack React Developer",
-    timeframe: "2024 – present",
+    timeframe: "2024 – 2026",
     note: "Social commerce platform. Led Creator Analytics mobile module and Next.js brand portal. Apollo GraphQL, Stripe Connect, Algolia.",
   },
   {
@@ -138,7 +138,7 @@ const experience: ExperienceEntry[] = [
   },
   {
     company: "NerdWallet",
-    role: "Senior React Native Developer",
+    role: "Senior Mobile Developer",
     timeframe: "2017 – 2019",
     note: "Predictive autocomplete for financial forms, Express + MongoDB APIs, Material Design across iOS and Android.",
   },
@@ -150,9 +150,9 @@ const experience: ExperienceEntry[] = [
   },
   {
     company: "Discord",
-    role: "React Native Developer",
+    role: "iOS Developer",
     timeframe: "2015",
-    note: "Reusable UI component library, React Navigation + Redux, chat performance work.",
+    note: "Reusable native iOS UI components in Swift, chat performance work, and early React Native evaluation.",
   },
   {
     company: "Sanmina Corporation",
@@ -175,7 +175,7 @@ export default function Home() {
           I ship mobile products end to end.
         </h1>
         <p className="mt-8 max-w-[40rem] text-xl leading-relaxed text-[color:var(--muted)]">
-          Ten years building React Native apps — field ops for airport
+          Thirteen years shipping mobile apps, most of them in React Native — field ops for airport
           technicians, consumer platforms at Airbnb and Vogue, and my own indie
           work. This site is a short list of the things I care about most.
         </p>

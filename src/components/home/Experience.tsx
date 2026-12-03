@@ -16,7 +16,7 @@ export function Experience({ entries }: { entries: ExperienceEntry[] }) {
           Selected experience
         </div>
         <h2 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-light leading-tight md:text-4xl">
-          Ten years across enterprise and consumer mobile.
+          Thirteen years across enterprise and consumer mobile.
         </h2>
       </div>
 
