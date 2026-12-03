@@ -8,7 +8,7 @@ import {
 export const metadata = {
   title: "DFW Airport — Case Study",
   description:
-    "An offline-first iPad field operations app for Dallas Fort Worth International Airport. React Native, Expo, ArcGIS, encrypted GPS breadcrumbs, 150+ managed devices.",
+    "An offline-first iPad field operations app for Dallas Fort Worth International Airport. React Native, Expo, ArcGIS, integrity-checked GPS breadcrumbs, 150+ managed devices.",
 };
 
 export const meta = {
@@ -64,7 +64,7 @@ This is not a consumer app. It's a piece of operational infrastructure where a f
   },
   {
     title: "Offline-first by default, not as a feature flag",
-    body: "Assignments and work orders cache to encrypted local storage on every successful fetch. Job completions, comments, and document uploads queue locally with retry. The default code path on every screen assumes the network is gone; the online path is a fast-path optimization layered on top.",
+    body: "Assignments and work orders cache to integrity-checked local storage on every successful fetch. Job completions, comments, and document uploads queue locally with retry. The default code path on every screen assumes the network is gone; the online path is a fast-path optimization layered on top.",
   },
   {
     title: "ArcGIS via custom WebView components",
@@ -75,8 +75,8 @@ This is not a consumer app. It's a piece of operational infrastructure where a f
     body: "The breadcrumb service captures every 5 minutes or 50 meters of movement, classifies activity from speed, retains 7 days, caps at 10,000 records, and batches uploads when connectivity returns. Built on Expo's documented background-task lifecycle rather than a sidecar native module — predictable OS behavior was worth more than raw control.",
   },
   {
-    title: "Encrypt local data with expo-crypto",
-    body: "Work-order data and breadcrumbs are operationally sensitive — the device is shared, sometimes lost, and lives inside a managed MDM fleet. Local storage is encrypted at rest with expo-crypto, not AsyncStorage in the clear, even though MDM provides device-level encryption already. Defense in depth.",
+    title: "Integrity-check local data with expo-crypto",
+    body: "Work-order data and breadcrumbs are operationally sensitive — the device is shared, sometimes lost, and lives inside a managed MDM fleet. Cached data is Base64-encoded and stored with SHA-256 checksums from expo-crypto, so a corrupted or altered record is detected instead of trusted. This is integrity checking, not encryption: the threat model was corruption in the field, and confidentiality at rest comes from the managed fleet's device-level encryption. It also kept the app inside the Expo managed workflow.",
   },
   {
     title: "iPad-first, not a stretched phone layout",
@@ -105,7 +105,7 @@ This is not a consumer app. It's a piece of operational infrastructure where a f
         { label: "Zustand", detail: "session + UI state" },
         { label: "React Query", detail: "server state + retry" },
         { label: "Offline queue", detail: "completions, comments, docs" },
-        { label: "AsyncStorage + expo-crypto", detail: "encrypted local cache" },
+        { label: "AsyncStorage + expo-crypto", detail: "integrity-checked local cache" },
       ],
     },
     {
